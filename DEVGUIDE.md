@@ -1,6 +1,49 @@
-[TOC]
+## Table of Contents
 
-# Integral: From Theory to Node to Network
+- [Preface](#preface)
+  - [What This Document Is](#what-this-document-is)
+  - [The Central Challenge](#the-central-challenge)
+  - [White Paper: Known Hard Problems](#white-paper-known-hard-problems)
+  - [The Approach: Starting Simple, Growing Honestly](#the-approach-starting-simple-growing-honestly)
+  - [How This Document Is Organized](#how-this-document-is-organized)
+  - [How to Read This Document Depending on Your Background](#how-to-read-this-document-depending-on-your-background)
+- [1. The Development Philosophy](#1-the-development-philosophy)
+  - [1.1 Why We Build in Minimal Slices](#11-why-we-build-in-minimal-slices)
+  - [1.2 Architectural Faithfulness vs. Functional Completeness](#12-architectural-faithfulness-vs-functional-completeness)
+  - [1.3 The Proof of Concept We Are Trying to Achieve](#13-the-proof-of-concept-we-are-trying-to-achieve)
+- [2. The Five Systems at a Glance](#2-the-five-systems-at-a-glance)
+  - [2.1 What Each System Does (Plain Language)](#21-what-each-system-does-plain-language)
+  - [2.2 How the Five Systems Depend on Each Other](#22-how-the-five-systems-depend-on-each-other)
+  - [2.3 The Master Data Flow Map](#23-the-master-data-flow-map)
+  - [2.4 What "Minimalistic but Faithful" Means in Practice](#24-what-minimalistic-but-faithful-means-in-practice)
+- [3. The Minimum Viable Module Set](#3-the-minimum-viable-module-set)
+  - [3.1 CDS — Collaborative Decision System](#31-cds--collaborative-decision-system-proposed-core-modules)
+  - [3.2 OAD — Open Access Design](#32-oad--open-access-design-proposed-core-modules)
+  - [3.3 ITC — Integral Time Credits](#33-itc--integral-time-credits-proposed-core-modules)
+  - [3.4 COS — Cooperative Organization System](#34-cos--cooperative-organization-system-proposed-core-modules)
+  - [3.5 FRS — Feedback & Review System](#35-frs--feedback--review-system-proposed-core-modules)
+  - [3.6 What Is Proposed for Deferral — and Why](#36-what-is-proposed-for-deferral--and-why)
+- [4. Critical Data Structures](#4-critical-data-structures)
+  - [4.1 Why Data Architecture Comes First](#41-why-data-architecture-comes-first)
+  - [4.2 The Core Data Contracts Between Systems](#42-the-core-data-contracts-between-systems)
+  - [4.3 Fields That Must Exist from Day One](#43-fields-that-must-exist-from-day-one-even-if-empty)
+  - [4.4 API Boundaries and Inter-System Interfaces](#44-api-boundaries-and-inter-system-interfaces)
+- [5. The Phased Expansion Path](#5-the-phased-expansion-path)
+  - [5.1 Phase 1 — Governance and System Definition](#51-phase-1--governance-and-system-definition)
+  - [5.2 Phase 2 — Minimum Viable System Development](#52-phase-2--minimum-viable-system-development)
+  - [5.3 Phase 3 — Simulation and Virtual Node Testing](#53-phase-3--simulation-and-virtual-node-testing)
+  - [5.4 Phase 4 — Real-World Deployment](#54-phase-4--real-world-deployment)
+- [6. Contributing to Integral](#6-contributing-to-integral)
+  - [6.1 Types of Contributors](#61-types-of-contributors)
+  - [6.2 Where Work Happens](#62-where-work-happens)
+  - [6.3 The Development and Design Processes](#63-the-development-and-design-processes)
+  - [6.4 Onboarding, Access, and Trust](#64-onboarding-access-and-trust)
+  - [6.5 Workflow and Consensus](#65-workflow-and-consensus)
+- [Appendix A — Glossary of Core Terms](#appendix-a--glossary-of-core-terms)
+- [Appendix B — Recommended Reading and Reference Systems](#appendix-b--recommended-reading-and-reference-systems)
+- [Appendix C — The Building Blocks of Software](#appendix-c--the-building-blocks-of-software-a-map-for-non-technical-contributors)
+
+# Integral: From Theory to Node
 ### A Development Guide for Contributors of All Kinds
 
 Version 0.1
