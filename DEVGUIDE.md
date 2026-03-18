@@ -43,7 +43,7 @@
 - [Appendix B — Recommended Reading and Reference Systems](#appendix-b--recommended-reading-and-reference-systems)
 - [Appendix C — The Building Blocks of Software](#appendix-c--the-building-blocks-of-software-a-map-for-non-technical-contributors)
 
-# Integral: From Theory to Node
+# Integral: From Theory to Node to Network
 ### A Development Guide for Contributors of All Kinds
 
 Version 0.1
@@ -1479,7 +1479,7 @@ Any contributor can initiate a change — to the architecture, to a module speci
 
 A well-formed issue clearly states what the concern is, why it matters, which systems or modules it touches, and what is already known about the range of possible responses. It does not need to arrive with a solution — but it does need to arrive with enough clarity that other contributors can engage with it meaningfully. The discipline of writing a clear issue is itself a useful test of whether a concern is ready to move forward.
 
-The repositories include issue templates for the most common issue types: architectural concerns, module proposals, process and governance questions, white paper critique, and documentation requests. Each template prompts the contributor to supply what deliberation will require. If no template fits, a general issue can still be opened — the templates are guides, not gatekeepers.
+The repositories include issue templates for the most common issue types. The five code repositories (cds, oad, cos, itc, frs) each carry four templates: architectural concerns, module proposals, interface and schema changes, and documentation requests. The specifications repository carries four templates specific to its function: architectural concerns, interface and schema changes, schema design questions, and documentation requests. The devguide and whitepaper repositories each carry two templates: proposals and corrections. The website repository carries a single site issue template. White paper critique has no template in the code or specifications repositories — all challenges to the white paper's specifications or assumptions belong in `integral/whitepaper`, regardless of which system surfaced the concern, so that architectural critique remains consolidated and visible across the whole contributor community.
 
 Issues are filed in the repository most directly relevant to their subject. An architectural question about the ITC belongs in `integral/itc`. A proposed change to an interface contract belongs in `integral/specifications`. A governance or process question belongs in `integral/decisions`. Correct placement matters — it determines which contributors see the issue, and the repository structure is itself a map of where different kinds of decisions are made.
 
