@@ -43,6 +43,7 @@
 - [Appendix B — Recommended Reading and Reference Systems](#appendix-b--recommended-reading-and-reference-systems)
 - [Appendix C — The Building Blocks of Software](#appendix-c--the-building-blocks-of-software-a-map-for-non-technical-contributors)
 
+
 # Integral: From Theory to Node to Network
 ### A Development Guide for Contributors of All Kinds
 
@@ -92,6 +93,8 @@ The challenges described here are not afterthoughts. They are structural tension
 
 **The value of labor and the one-to-one question.** The white paper proposes weighting labor contributions by skill, scarcity, and ecological sensitivity, with time decay applied to accumulated credits. Both mechanisms have a coherent rationale. Both also introduce significant complexity, governance surface area, and philosophical tension. Traditional time banks operate on a simple one-to-one principle — one hour of any person's time equals one credit — as a deliberate moral commitment to the equal worth of human effort. The argument that differential weighting reproduces market wage logic inside a system designed to transcend it is serious and not fully resolved. Whether weighting and decay are necessary sophistications or unnecessary complications that import the assumptions they were meant to replace is one of the most important questions this community needs to work through before building the ITC system.
 
+It is also worth clarifying a commonly misread aspect of the ITC scope boundary. The white paper's exclusion of democratic participation and creative ideation from ITC generation is not a statement that intellectual work is less valuable than physical labor. The operative criterion is necessity and node mandate: work that the node has identified as operationally necessary through its CDS process — whether physical or intellectual — generates ITCs. A contributor doing mandated research, solving a critical design problem, or performing essential analytical work earns credits in exactly the same way a contributor doing physical fabrication does. Routine governance participation and unsanctioned speculative exploration do not. This distinction is deliberate and coherent, not an oversight.
+
 **Verification and the oracle problem.** The system's integrity depends on accurate data entry across all five systems. Labor events must be honestly logged. Ecological assessments must reflect reality. Production outputs must be accurately reported. The white paper relies heavily on peer verification and community trust. But strategic misrepresentation — not outright fraud, but selective emphasis, optimistic self-assessment, or gaming verification thresholds — is a persistent risk in any self-reported system. One promising approach is physical triangulation: if the transport cooperative logged fifty tons of steel arriving at your node, your claim to have used ten tons is immediately suspect without requiring any accusation. Outcome-based verification — authenticating labor by confirming that the outputs exist and passed quality assessment, rather than by counting hours — is similarly robust. These approaches need to be designed into the system's core architecture, not treated as edge-case auditing tools.
 
 **Governance velocity vs. crisis response.** Democratic deliberation takes time. Physical crises — a supply chain collapse, an ecological threshold crossed suddenly, infrastructure failure — do not wait for the CDS pipeline to complete. Stafford Beer's Viable System Model provides a relevant principle: operational units should have autonomy to respond to local shocks immediately, with higher-order deliberation reviewing and adjusting the response after the immediate crisis is contained. Integral needs pre-approved emergency response protocols that activate automatically under defined conditions, with clear sunset mechanisms so that emergency powers don't persist beyond their intended scope. The design of those protocols — what triggers them, who controls them, and how they dissolve — is unresolved.
@@ -100,9 +103,9 @@ The challenges described here are not afterthoughts. They are structural tension
 
 **Enforcement without coercion.** Integral has no police force, no legal enforcement mechanism internal to the system, and no way to compel compliance with its governance decisions. The proposed enforcement mechanism is network interdependence: a node that violates shared ecological constraints or federation agreements faces the cessation of electricity transfers, material provisioning, tool access, and software updates from the rest of the network. This is coherent at mature network scale, when nodes are genuinely interdependent. In the early network, when nodes may still have substantial market-economy fallbacks through their Interface Cooperatives, the mechanism may lack teeth. The line between a rogue node and a node with a principled disagreement also needs to be carefully defined — this is a first-order governance problem, not a technical one.
 
-**The Interface Cooperative drift risk.** Interface Cooperatives — the mechanism by which early nodes interact with the market economy during transition — are designed to digest capital rather than accumulate it, converting market-facing revenue into commons assets. The history of worker cooperatives that began with strong principles and gradually absorbed market logic as they deepened their market-facing operations is extensive. The administrators of ICs are the people most exposed to market logic and most likely to internalize it. Structural safeguards — irrevocable asset trusts, sortition-based selection, mandatory rotation, hard-coded dissolution triggers — are the right tools, but they need to be specified carefully and enforced architecturally, not just stated as policy.
+**The Interface Cooperative as primary structure, not edge case.** The white paper describes Interface Cooperatives as "the primary metabolic bridge" between the existing market economy and Integral during transition. For the Transition Generation — the first real-world nodes — the IC is not optional scaffolding or a risk to be managed. It is the primary legal and operational structure through which a node acquires tools, pays taxes, complies with labor law, and interacts with external supply chains. Land, machinery, utilities, taxes, raw materials, and legal compliance all remain priced and enforced externally. Without a functioning IC, early nodes face a choice between isolation from essential resources or premature legal confrontation with entrenched institutions. Neither is viable. The drift risk is real — the history of cooperatives that began with strong principles and gradually absorbed market logic is extensive — and structural safeguards are necessary: irrevocable asset trusts, sortition-based selection, mandatory rotation, and hard-coded dissolution triggers. But these safeguards must be specified within a fully articulated Minimum Viable IC design, which is a critical Phase 3 or Phase 4 deliverable. This project must produce a practical IC specification before real-world node deployment is attempted. Treating the IC as peripheral understates what early nodes will actually depend on.
 
-**Legal and jurisdictional reality.** Integral nodes will exist within states that have property law, labor law, tax law, and regulatory frameworks designed around market institutions. A CDS decision that violates local labor law is unenforceable and exposes participants to legal liability. The relationship between Integral's internal governance and external legal systems is almost entirely unaddressed in the white paper. This is not a detail to resolve later — it is a constraint that shapes what early nodes can actually do, and from the beginning of development.
+**Legal and jurisdictional reality.** Integral nodes will exist within states that have property law, labor law, tax law, and regulatory frameworks designed around market institutions. A CDS decision that violates local labor law is unenforceable and exposes participants to legal liability. The white paper is explicit that taxation and regulatory compliance remain primary constraints throughout the transition — this is not a concession of principle but a strategic necessity. The relationship between Integral's internal governance and external legal systems requires careful navigation from the beginning of node development, not resolution in a later phase.
 
 **The expertise concentration problem.** OAD certification of complex goods — medical devices, structural components, electrical systems — requires genuine technical expertise. Expertise concentrates. The people capable of certifying a load-bearing structural design are few, and their judgment cannot be fully democratized without being diluted into meaninglessness. This creates a de facto authority structure inside OAD that the governance architecture doesn't formally account for. How technical authority is legitimized, constrained, and held accountable within a democratic framework is an open design problem.
 
@@ -232,7 +235,7 @@ The OAD is the system's shared knowledge base for how things are made — and mo
 
 The ITC is the system's contribution accounting mechanism. When a participant performs work that the community has identified as necessary — fabricating a component, driving a shuttle, maintaining equipment, documenting a process — that contribution is logged and recognized through time credits. Credits are not money and cannot be transferred, traded, or accumulated indefinitely. They decay over time to prevent stratification and hoarding. The ITC ledger records who contributed what, enabling proportional access to goods and services while maintaining a transparent record of collective effort. In this way, Integral preserves reciprocity between contribution and access without introducing the dynamics of a market economy.
 
-Two boundaries are structural and non-negotiable. First, democratic participation and creative ideation do not generate ITCs. Governance involvement, critique, and deliberation belong to the commons — compensating them with credits would distort governance and reintroduce competitive dynamics into domains that must remain non-rival. Second, the ITC system is designed to make itself progressively less necessary. As designs improve, automation increases, and cooperative production scales, access values drop proportionally. Entire categories of goods are expected to asymptotically approach zero contribution requirement, eventually exiting the ITC domain entirely. The system is not designed to institutionalize the accounting of labor indefinitely — it is designed to make abundant, low-burden access to essential goods the normal condition of life in a mature node.
+Two boundaries are structural and non-negotiable. First, the ITC system applies only to work that is operationally necessary and node-mandated — meaning the node has identified the work as a genuine system need through its CDS process and linked it to COS as a recognized task. This criterion applies equally to physical and intellectual work. A contributor solving a critical structural problem in the ecological coefficient engine is doing operationally necessary work — if the node has mandated it — and generates ITCs just as a contributor fabricating a component does. What does not generate ITCs is routine democratic participation, standing governance involvement, and self-directed speculative ideation that has not been recognized as a system necessity. This is not a bias against intellectual work. It is a necessity-mandate criterion that prevents governance from being distorted by credit incentives and ensures that speculative or personal exploration does not draw on the commons in the way that recognized, necessary contribution does. The white paper is deliberate and coherent on this point: the exclusion is defined by mandate and necessity, not by the physical or intellectual character of the work. Second, the ITC system is designed to make itself progressively less necessary. As designs improve, automation increases, and cooperative production scales, access values drop proportionally. Entire categories of goods are expected to asymptotically approach zero contribution requirement, eventually exiting the ITC domain entirely. The system is not designed to institutionalize the accounting of labor indefinitely — it is designed to make abundant, low-burden access to essential goods the normal condition of life in a mature node.
 
 **COS — Cooperative Organization System**
 
@@ -330,9 +333,9 @@ The map shows that every system both gives and receives. There are no purely pas
 
 ### 2.4 What "Minimalistic but Faithful" Means in Practice
 
-The phrase has appeared several times already in this document. It is worth making it concrete before moving into the module-level detail of Section 3.
+It is worth making sure this phrase is concrete before moving into the module-level detail of Section 3.
 
-Consider the ITC's time-decay mechanism. In the full white paper specification, decay is a nuanced function that accounts for contribution type, node context, and federated calibration. In the minimal first implementation, decay will be a simple flat reduction applied on a regular automated schedule, governed by a CDS-approved DecayRule record. The mechanism is simpler by orders of magnitude. But the *principle* — that credits cannot be accumulated indefinitely, that the system structurally prevents the emergence of a class of permanent credit-holders — is fully present. The data structure that holds a credit balance already has a field for the decay rule in use. When the more sophisticated decay function is built in a later phase, it replaces the referenced rule. It does not require redesigning the schema.
+Consider the ITC's time-decay mechanism. In the full white paper specification, decay is a nuanced function that accounts for contribution type, node context, and federated calibration. In the minimal first implementation, decay uses an exponential half-life model with an inactivity grace window — exactly as specified in the white paper — governed by a CDS-approved DecayRule record. What is simpler in Phase 2 is not the mechanism but the policy parameters: the CDS-approved rule starts with a conservative half-life and grace window rather than sophisticated per-contribution-type calibration. The *principle* — that credits cannot be accumulated indefinitely, that the system structurally prevents the emergence of a class of permanent credit-holders — is fully present from day one. The data structure that holds a credit balance already has fields for half-life and grace window. When more sophisticated decay policy is introduced in a later phase, it replaces the referenced rule parameters. It does not require redesigning the schema.
 
 Contrast this with a decision to skip the OAD certification step in early nodes because it feels like unnecessary overhead. A design goes directly from proposal to production without passing through a certification gate. This is not a simplification — it is a violation. The principle that production requires certified design is not a feature of OAD; it is a foundational constraint of the entire system. Bypassing it, even temporarily, means COS has no authoritative source of truth for what it is building, ITC has no reliable basis for ecological flagging, and FRS has no design baseline against which to assess production outcomes. The system is structurally broken even if it appears to function locally.
 
@@ -504,7 +507,7 @@ The weighting engine must accept 1.0 as a valid multiplier for all tiers by defa
 
 **Module 3 — Time-Decay Mechanism** *(Included, simplified)*
 
-Non-accumulation is a foundational principle of the ITC. It must be present from the first credit ever issued. In the minimal version, decay is implemented as a flat percentage reduction applied on a regular automated schedule — a single configurable parameter set by CDS policy. The decay function is simple, but its architecture is not arbitrary: decay affects unused balances only — credits extinguished through access are not subject to decay, and decay is not a punishment for inactivity but a normalization mechanism that keeps access aligned with present participation. Most importantly, the decay rate must reference a **CDS-approved DecayRule record** rather than a hardcoded value. This means the schema for decay calculation includes a `decay_rule_id` field from day one. Initially, the referenced rule specifies a simple flat rate. Later, more sophisticated rules — contribution-type-sensitive rates, need-adjusted exemptions, federated calibration — replace the rate value without requiring schema changes. The governance architecture for CDS to own decay policy is present from the beginning, not retrofitted later.
+Non-accumulation is a foundational principle of the ITC. It must be present from the first credit ever issued. In the minimal version, decay is implemented as an **exponential half-life function with an inactivity grace window** — consistent with the white paper specification — applied on a regular automated schedule and governed by a CDS-approved DecayRule record. The decay mechanism is not simplified in Phase 2; what is simplified is the CDS policy that governs it. Phase 2 begins with a conservative, straightforward half-life value and grace window set by CDS, rather than sophisticated per-contribution-type or federated calibration. The schema includes `decay_half_life_days` and `decay_inactivity_grace_days` from day one. Decay affects unused balances only — credits extinguished through access are not subject to decay — and decay is not a punishment for inactivity but a normalization mechanism that keeps access aligned with present participation. The decay rule must reference a **CDS-approved DecayRule record** rather than a hardcoded value. Later, more sophisticated rules — contribution-type-sensitive rates, need-adjusted exemptions, federated calibration — replace the policy parameters without requiring schema changes. The governance architecture for CDS to own decay policy is present from the beginning, not retrofitted later.
 
 *What is deferred:* Contribution-type-sensitive decay rates. Need-adjusted decay exemptions. Federated decay calibration across nodes.
 
@@ -735,7 +738,10 @@ CertifiedDesign {
     authored_by         // list of node-id:participant-id references
     created_at          // timestamp of first submission
     certified_at        // timestamp of certification decision
-    certified_by        // reference to the OAD certification panel record
+    certified_by        // List[str] — participant IDs of all panel members who certified
+                        // this design. Must be a list, not a single reference, to preserve
+                        // the accountable audit trail of the full certification panel.
+                        // Matches white paper CertificationRecord schema: certified_by: List[str]
     cds_mandate_ref     // reference to the CDS decision that authorized design work
                         // [devguide extension — not in white paper schema, added for traceability]
     status              // draft | under_review | optimized | ready_for_certification |
@@ -1139,6 +1145,8 @@ submit_certification_review_request(design_id, version, finding_ref, severity) �
 
 These functions represent FRS's authority to push corrective signals back into OAD based on operational reality. `submit_coefficient_recalibration` adjusts ecological coefficients when real-world degradation, scarcity, or ecosystem strain diverges from modeled values. `submit_lifecycle_revision` updates durability and maintenance assumptions when deployed goods perform differently than certified. `submit_certification_review_request` initiates a formal review request for a design's certification status — OAD receives the request and retains full authority over whether and how to act on it. FRS provides the evidence and initiates the review; it does not direct the outcome.
 
+**Critical boundary:** `submit_certification_review_request` does not halt production. It submits a non-executive recommendation that routes to OAD as a flagged concern. Any decision to suspend, revoke, or supersede a certification must pass through OAD review and ultimately through CDS deliberation before it has any operational effect. FRS flags the divergence. It does not pull the trigger. Production continues unless and until CDS ratifies a decision to the contrary through the standard governance process. This boundary is what prevents FRS diagnostic authority from becoming a form of algorithmic shadow governance.
+
 All three functions require an evidence reference — a finding from FRS Module 2 — and are recorded permanently in both the FRS and OAD ledgers.
 
 ---
@@ -1351,7 +1359,7 @@ Integral welcomes many kinds of contributors. Not everyone writes code, and the 
 
 **Thinkers** — Researchers, theorists, economists, governance scholars, and domain experts who engage with the architecture at the conceptual level. Thinkers examine whether the system is logically sound, whether its assumptions hold under scrutiny, and whether it addresses the problems it claims to solve. Well-argued critique is among the most valuable contributions the project receives — identifying a flaw in a mechanism early is often more valuable than implementing a new feature.
 
-**Practitioners** — People with real experience running cooperative organizations, mutual aid networks, commons governance systems, or community-based initiatives. Practitioners evaluate whether the system would function under real social conditions. Their insights into failure modes, coordination friction, and governance dynamics are essential. Integral must work not only in theory but in lived cooperative practice (Practitioners with structured facilitation experience are particularly needed for the CDS Module 9 escalation path, where irreducible value conflicts require high-bandwidth human deliberation — and eventually, Syntegrity sessions — that no algorithm can substitute for).
+**Practitioners** — People with real experience running cooperative organizations, mutual aid networks, commons governance systems, or community-based initiatives. Practitioners evaluate whether the system would function under real social conditions. Their insights into failure modes, coordination friction, and governance dynamics are essential. Integral must work not only in theory but in lived cooperative practice. Practitioners with structured facilitation experience are particularly needed for the CDS Module 9 escalation path, where irreducible value conflicts require high-bandwidth human deliberation — and eventually, Syntegrity sessions — that no algorithm can substitute for.
 
 **Makers** — Writers, designers, communicators, and documentarians who make the project understandable and accessible. Makers create documentation, onboarding materials, visual explanations, and public communication that allow new contributors and future node participants to understand how the system works. Clear communication is not peripheral to a project of this complexity — it is load-bearing.
 
@@ -1386,27 +1394,28 @@ The relationship between the two platforms follows a single governing rule: **Di
 
 #### Discord Channels
 
-| Category           | Channel                | Purpose                                            |
-| ------------------ | ---------------------- | -------------------------------------------------- |
-| **Welcome**        | `#start-here`          | Orientation and pinned links                       |
-|                    | `#announcements`       | Write-restricted, project-wide only                |
-|                    | `#introductions`       |                                                    |
-| **Community**      | `#general`             |                                                    |
-|                    | `#governance`          | CDS process discussions, pre-pipeline deliberation |
-|                    | `#off-topic`           |                                                    |
-| **Documents**      | `#whitepaper`          |                                                    |
-|                    | `#devguide`            |                                                    |
-|                    | `#website`             |                                                    |
-| **Working Groups** | `#wg-cds`              | Priority working group                             |
-|                    | `#wg-oad`              |                                                    |
-|                    | `#wg-cos`              |                                                    |
-|                    | `#wg-itc`              |                                                    |
-|                    | `#wg-frs`              |                                                    |
-| **Infrastructure** | `#specifications`      |                                                    |
-|                    | `#decisions`           |                                                    |
-|                    | `#research`            |                                                    |
-| **Proto-Nodes**    | `#proto-nodes-general` |                                                    |
-|                    | `#node-guide`          |                                                    |
+| Category                  | Channel                   | Purpose                                                        |
+| ------------------------- | ------------------------- | -------------------------------------------------------------- |
+| **Welcome**               | `#start-here`             | Orientation and pinned links — read-only                       |
+|                           | `#announcements`          | Write-restricted, project-wide only — read-only                |
+|                           | `#introductions`          | New contributor introductions — forum                          |
+| **System Development**    | `#integral-cds`           | CDS module discussion — forum, priority working group          |
+|                           | `#integral-oad`           | OAD module discussion — forum                                  |
+|                           | `#integral-cos`           | COS module discussion — forum                                  |
+|                           | `#integral-itc`           | ITC module discussion — forum                                  |
+|                           | `#integral-frs`           | FRS module discussion — forum                                  |
+|                           | `#specifications`         | Interface contracts and schema architecture — forum            |
+| **Theory & Docs**         | `#white-paper`            | White paper discussion and critique — forum                    |
+|                           | `#dev-guide`              | Development guide discussion — forum                           |
+|                           | `#research`               | Systems theory, cybernetics, cooperative economics — forum     |
+| **Node Community Focus**  | `#applied-technology`     | Node-relevant efficiency technologies — forum                  |
+|                           | `#foundational-projects`  | Foundational node project ideation — forum                     |
+|                           | `#proto-node-dev`         | Proto-node development and legal frameworks — forum            |
+| **Project Management**    | `#governance-proposals`   | Development workflow and governance methodology — forum        |
+|                           | `#critical-issues`        | Immediate operational problems — text                          |
+| **Move to GitHub**        | `#ready-to-propose`       | Structured proposal staging ground — forum                     |
+| **Platforms**             | `#website`                | Website and future node online infrastructure — forum          |
+|                           | `#mobile-app`             | Mobile application ideation and planning — forum               |
 
 ---
 
@@ -1465,7 +1474,7 @@ Any contributor can initiate a change — to the architecture, to a module speci
 
 | Step | Platform | Action |
 |------|----------|--------|
-| 1. Discussion | Discord | Concern raised in working group channel or `#governance` |
+| 1. Discussion | Discord | Concern raised in relevant working channel; mature proposals staged in `#ready-to-propose` |
 | 2. Issue | GitHub | Filed in relevant repository using appropriate template |
 | 3. Deliberation | GitHub issue thread | Assumptions challenged, alternatives considered, blocking objections raised & addressed |
 | 4. Proposal | GitHub issue or document | Specific change articulated and opened for final review |
@@ -1473,7 +1482,7 @@ Any contributor can initiate a change — to the architecture, to a module speci
 | 6. Pull Request | GitHub | References issue, reviewed for correctness, merged by trustee |
 | 7. Decision Record | `integral/decisions` | Append-only, immutable record of ratified change |
 
-**1. Discussion — Discord** All substantive engagement begins in conversation. A concern is raised, an idea is floated, or a problem is identified — typically in the relevant working group channel or in `#governance` for process questions. This stage is informal and exploratory. Its purpose is to establish whether an idea has enough substance and support to warrant formal development. Not every Discord discussion becomes a GitHub issue, and that is by design. Discord is the filter, not the record.
+**1. Discussion — Discord** All substantive engagement begins in conversation. A concern is raised, an idea is floated, or a problem is identified — typically in the relevant working channel in System Development, Theory & Docs, or Project Management. This stage is informal and exploratory. Its purpose is to establish whether an idea has enough substance and support to warrant formal development. Not every Discord discussion becomes a GitHub issue, and that is by design. Discord is the filter, not the record.
 
 **2. Issue — GitHub** When a discussion produces something concrete — a specific problem to solve, a proposed change, a question requiring a decision — it is captured as a GitHub issue in the relevant repository. An issue is not a proposal for a change; it is a structured description of a problem or question that may lead to one. It is the point at which an informal concern becomes a formal work item: visible to all contributors, permanently recorded, and open for deliberation.
 
@@ -1487,7 +1496,7 @@ Issues are filed in the repository most directly relevant to their subject. An a
 
 *To ensure issues receive attention, contributors should watch the repositories relevant to their work.* Watching a repository means opting in to GitHub notifications for all activity in that repo — new issues, comments, and pull requests. In the early project, when the community is small, all contributors are encouraged to watch all repositories. As the project grows, watching the repositories corresponding to your working group is the minimum expectation.
 
-When a significant issue is opened, the contributor who opened it should also post a brief note in the corresponding Discord working group channel — or in `#governance` for process questions — linking directly to the issue. This is not a formal requirement but an expected community norm. It closes the gap between where conversation begins and where formal work is recorded, and ensures that an issue does not sit unread simply because a contributor was not watching the right repository.
+When a significant issue is opened, the contributor who opened it should also post a brief note in the corresponding Discord working channel — linking directly to the issue. This is not a formal requirement but an expected community norm. It closes the gap between where conversation begins and where formal work is recorded, and ensures that an issue does not sit unread simply because a contributor was not watching the right repository.
 
 **4. Proposal — GitHub issue or dedicated document** When deliberation has produced sufficient clarity, a specific proposal is articulated. This may happen within the issue thread itself or as a separate document linked from it, depending on the complexity of the change. The proposal states precisely what is being proposed, why this approach is preferred over alternatives considered, what its implications are for other systems or processes, and what a successful outcome looks like. At this stage the proposal is open for final review. Contributors may express support, raise remaining concerns, or identify conditions that must be met before they can support it.
 
@@ -1831,4 +1840,4 @@ What matters is the structure of the system being built, not the specific langua
 
 © This document is released under the Creative Commons Attribution–NonCommercial–ShareAlike 4.0 International License (CC BY-NC-SA 4.0). You may copy, redistribute, and adapt the material for non-commercial purposes, provided that you attribute the original work and distribute any adaptations under the same license. This license is consistent with the living, contributor-revised nature of this document. Commercial use requires prior written permission.
 
-*Version 0.1
+Version 0.1
